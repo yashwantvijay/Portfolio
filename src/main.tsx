@@ -1,6 +1,6 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import { ArrowDownRight, ArrowRight, ArrowUpRight, Github, Linkedin, Mail, MapPin, ExternalLink, Code2, Smartphone, Layers3 } from 'lucide-react';
+import { ArrowDownRight, ArrowRight, ArrowUpRight, Github, Linkedin, MapPin, ExternalLink, Code2, Smartphone, Layers3 } from 'lucide-react';
 import './styles.css';
 
 const github = 'https://github.com/yashwantvijay';
