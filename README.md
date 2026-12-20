@@ -1,41 +1,17 @@
 # Yashwant V — Portfolio v2
 
-A responsive personal portfolio rebuilt using **React, TypeScript, and Vite**.
+React, TypeScript, and Vite portfolio on the `portfolio-v2` branch.
 
-## Quick start
+## Run locally
 
-Requires Node.js 20 or later.
-
-```bash
-npm install
+```sh
+npm ci
+npm run typecheck
+npm test
+npm run build
 npm run dev
 ```
 
-## Validation
+The page uses conceptual CSS project previews. They are not screenshots of professional work. The Ark has no public link because access has not been verified.
 
-```bash
-npm run typecheck
-npm run build
-npm run preview
-```
-
-## Deployment
-
-Use Vercel's Vite preset. Build command: `npm run build`. Output directory: `dist`.
-
-**Branch:** `portfolio-v2` — review and test before merging into `master`.
-
-## Content notes
-
-- The Ark is professional product work and links are intentionally omitted because the product source is not public.
-- Project descriptions should be reviewed for accuracy and employer confidentiality before publishing.
-- Add approved project screenshots, updated CV and your preferred contact email as the next iteration.
-- Do not restore the old EmailJS contact form without validating and hardening its configuration.
-
-## Stack
-
-React 18 · TypeScript · Vite · Lucide React · plain responsive CSS.
-
-## Previous version
-
-The original static HTML/CSS/JS implementation is preserved on `master` until the new site is approved.
+For local browser QA, start the Vite server and run `node scripts/browser-check.mjs`. The script requires Chrome and captures 1440, 768, 390, and 320 px screenshots while checking overflow, project cards, the mobile menu, and browser exceptions. Set `CHROME_PATH` if Chrome is installed elsewhere.

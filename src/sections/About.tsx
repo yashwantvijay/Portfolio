@@ -1,0 +1,3 @@
+import { SectionHeading } from '../components/SectionHeading';
+import { capabilities } from '../data/portfolio';
+export function About() { return <section className="about-section shell section-pad" id="about" aria-labelledby="about-title"><SectionHeading number="02" label="WHAT I DO" id="about-title" title={<>Built on curiosity.<br /><em>Driven by craft.</em></>} description="I care about clear flows, dependable behavior, maintainable code, and useful experiences." /><div className="capabilities">{capabilities.map((item, i) => <article className="capability" key={item.title}><span className="eyebrow">0{i + 1}</span><h3>{item.title}</h3><p>{item.body}</p><div className="capability-skills">{item.skills}</div></article>)}</div></section>; }
